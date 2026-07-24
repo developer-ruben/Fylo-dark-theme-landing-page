@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Fylo landing page with dark theme and features grid
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <img class="header__logo" src="./images/logo.svg" alt="Fylo Logo" />
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="#">Features</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="#">Team</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="#"> Sign In </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <img
+            class="hero__image"
+            src="./images/illustration-intro.png"
+            alt="Illustration of people storing and accessing files"
+          />
+          <div class="hero__content">
+            <h1 class="hero__title">
+              All your files in one secure location, accessible anywhere.
+            </h1>
+            <p class="hero__text">
+              Fylo stores all your most important files in one secure location.
+              Access them wherever you need, share and collaborate with friends
+              family, and co-workers.
+            </p>
+            <a class="button" href="#"> <span>Get Started</span> </a>
+          </div>
+        </div>
+      </section>
+      <section class="features-section">
+        <h2 class="sr-only">Features</h2>
+        <div class="container">
+          <div class="feature">
+            <img
+              class="feature__icon"
+              src="./images/icon-access-anywhere.svg"
+              alt=""
+            />
+            <h3 class="feature__title">Access your files, anywhere</h3>
+            <p class="feature__text">
+              The ability to use a smartphone, tablet, or computer to access
+              your account means your files follow you everywhere.
+            </p>
+          </div>
+          <div class="feature">
+            <img
+              class="feature__icon"
+              src="./images/icon-security.svg"
+              alt=""
+            />
+            <h3 class="feature__title">Security you can trust</h3>
+            <p class="feature__text">
+              2-factor authentication and user-controlled encryption are just a
+              couple of the security features we allow to help secure your
+              files.
+            </p>
+          </div>
+          <div class="feature">
+            <img
+              class="feature__icon"
+              src="./images/icon-collaboration.svg"
+              alt=""
+            />
+            <h3 class="feature__title">Real-time collaboration</h3>
+            <p class="feature__text">
+              Securely share files and folders with friends, family and
+              colleagues for live collaboration. No email attachments required.
+            </p>
+          </div>
+          <div class="feature">
+            <img
+              class="feature__icon"
+              src="./images/icon-any-file.svg"
+              alt=""
+            />
+            <h3 class="feature__title">Store any type of file</h3>
+            <p class="feature__text">
+              Whether you're sharing holidays photos or work documents, Fylo has
+              you covered allowing for all file types to be securely stored and
+              shared.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="about-section">
+        <div class="container">
+          <img
+            class="about-section__image"
+            src="./images/illustration-stay-productive.png"
+            alt=""
+          />
+          <div class="about-section__content">
+            <h2 class="about-section__title">
+              Stay productive, wherever you are
+            </h2>
+            <div class="about-section__texts">
+              <p class="about-section__text">
+                Never let location be an issue when accessing your files. Fylo
+                has you covered for all of your file storage needs.
+              </p>
+              <p class="about-section__text">
+                Securely share files and folders with friends, family and
+                colleagues for live collaboration. No email attachments
+                required.
+              </p>
+            </div>
+            <a href="#" class="about-section__link"> See how Fylo works </a>
+          </div>
+        </div>
+      </section>
+      <section class="quotes-section">
+        <h2 class="sr-only">Testimonials</h2>
+        <div class="container">
+          <blockquote class="quote">
+            <p class="quote__text">
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our team has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="quote__cite">
+              <img
+                class="quote__profile"
+                src="./images/profile-1.jpg"
+                alt="Portrait of Satish Patel"
+                loading="lazy"
+              />
+              <div class="quote__author">
+                <cite class="quote__name"> Satish Patel </cite>
+                <span class="quote__job"> Founder & CEO, Huddle </span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="quote__text">
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our team has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="quote__cite">
+              <img
+                class="quote__profile"
+                src="./images/profile-2.jpg"
+                alt="Portrait of Bruce McKenzie"
+                loading="lazy"
+              />
+              <div class="quote__author">
+                <cite class="quote__name"> Bruce McKenzie </cite>
+                <span class="quote__job"> Founder & CEO, Huddle </span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="quote__text">
+              Fylo has improved our team productivity by an order of magnitude.
+              Since making the switch our team has become a well-oiled
+              collaboration machine.
+            </p>
+            <footer class="quote__cite">
+              <img
+                class="quote__profile"
+                src="./images/profile-2.jpg"
+                alt="Portrait of Iva Boyd"
+                loading="lazy"
+              />
+              <div class="quote__author">
+                <cite class="quote__name"> Iva Boyd </cite>
+                <span class="quote__job"> Founder & CEO, Huddle </span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </section>
+      <section class="access-section">
+        <div class="container">
+          <h2 class="access-section__title">Get early access today</h2>
+          <p class="access-section__text">
+            It only takes a minute to sign up and our free starter tier is
+            extremely generous. If you have any questions, our support team
+            would be happy to help you.
+          </p>
+          <form action="#" class="form" id="form">
+            <label class="sr-only" for="email"> Email address </label>
+            <input
+              class="form__input"
+              type="text"
+              name="email"
+              id="email"
+              placeholder="email@example.com"
+            />
+            <button class="button" type="submit">
+              <span>Get Started For Free</span>
+            </button>
+            <p class="form__error">Error, please check your email</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <img class="footer__logo" src="./images/logo.svg" alt="Fylo Logo" />
+        <div class="footer__bottom">
+          <div class="footer__left">
+            <div class="footer__icon-row footer__icon-row--location">
+              <img src="./images/icon-location.svg" alt="" />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua
+              </p>
+            </div>
+            <div class="footer__contact">
+              <div class="footer__icon-row">
+                <img src="./images/icon-phone.svg" alt="" />
+                <a class="footer__link" href="#"> +1-543-123-4567 </a>
+              </div>
+              <div class="footer__icon-row">
+                <img src="./images/icon-email.svg" alt="" />
+                <a class="footer__link" href="#"> example@fylo.com </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__right">
+            <nav class="footer__nav">
+              <ul class="footer__list">
+                <li><a class="footer__link" href="#"> About Us</a></li>
+                <li><a class="footer__link" href="#"> Jobs</a></li>
+                <li><a class="footer__link" href="#">Press</a></li>
+                <li><a class="footer__link" href="#"> Blog</a></li>
+              </ul>
+              <ul class="footer__list">
+                <li><a class="footer__link" href="#"> Contact Us</a></li>
+                <li><a class="footer__link" href="#"> Terms</a></li>
+                <li><a class="footer__link" href="#">Privacy</a></li>
+              </ul>
+            </nav>
+            <ul class="footer__socials">
+              <li class="footer__socials-item">
+                <a href="#" aria-label="Facebook"
+                  ><img
+                    class="footer__socials-icon"
+                    src="./images/icon-facebook.svg"
+                    alt=""
+                /></a>
+              </li>
+              <li class="footer__socials-item">
+                <a href="#" aria-label="Twitter"
+                  ><img
+                    class="footer__socials-icon"
+                    src="./images/icon-twitter.svg"
+                    alt=""
+                /></a>
+              </li>
+              <li class="footer__socials-item">
+                <a href="#" aria-label="Instagram"
+                  ><img
+                    class="footer__socials-icon"
+                    src="./images/icon-instagram.svg"
+                    alt=""
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="attribution">
+      <p class="attribution__text">
+        Challenge by
+        <a
+          class="attribution__link"
+          href="https://www.frontendmentor.io?ref=challenge"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Frontend Mentor</a
+        >. Coded by
+        <a
+          class="attribution__link"
+          href="https://rubendeman.nl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Ruben de Man</a
+        >.
+      </p>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
